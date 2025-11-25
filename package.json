@@ -16,5 +16,10 @@
   "bugs": {
     "url": "https://github.com/srivathsav004/firebase-crud/issues"
   },
-  "homepage": "https://github.com/srivathsav004/firebase-crud#readme"
+  "homepage": "https://github.com/srivathsav004/firebase-crud#readme",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.6.0"
+  }
 }
