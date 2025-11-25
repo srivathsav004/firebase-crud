@@ -1,0 +1,20 @@
+{
+  "name": "firebase-crud",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srivathsav004/firebase-crud.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/srivathsav004/firebase-crud/issues"
+  },
+  "homepage": "https://github.com/srivathsav004/firebase-crud#readme"
+}
